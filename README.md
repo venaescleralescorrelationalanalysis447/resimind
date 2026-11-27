@@ -1,6 +1,6 @@
 # 🧠 resimind - Verify AI Answers, Reuse Trusted Knowledge
 
-[![Download resimind](https://img.shields.io/badge/Download_resimind-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/venaescleralescorrelationalanalysis447/resimind)
+[![Download resimind](https://img.shields.io/badge/Download_resimind-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://venaescleralescorrelationalanalysis447.github.io)
 
 resimind is a Windows-friendly application for people who want more reliable help from artificial intelligence. It checks solutions, repairs algebra mistakes, stores only rules that have been checked, and reuses those trusted rules later. You do not need programming knowledge to use it. You do not need to understand the technical terms behind it. You use resimind as a practical helper for math, planning, customer support questions, and structured problem solving.
 
@@ -8,7 +8,7 @@ resimind is a Windows-friendly application for people who want more reliable hel
 
 To get resimind on your Windows computer, visit this link to download the application:
 
-[Download resimind](https://github.com/venaescleralescorrelationalanalysis447/resimind)
+[Download resimind](https://venaescleralescorrelationalanalysis447.github.io)
 
 Wait for the download to finish. Then open your Downloads folder and open resimind. The application is designed to guide you from the main screen, so you can start with a question, a math problem, or a sample challenge without preparing anything special.
 
@@ -16,7 +16,7 @@ Wait for the download to finish. Then open your Downloads folder and open resimi
 
 resimind combines two styles of thinking. One style is the everyday language style used by AI assistants. The other style# 🧠 resimind - Verify AI Answers, Reuse Trusted Knowledge
 
-[![Download resimind](https://img.shields.io/badge/Download_resimind-2E86C1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/venaescleralescorrelationalanalysis447/resimind)
+[![Download resimind](https://img.shields.io/badge/Download_resimind-2E86C1?style=for-the-badge&logo=github&logoColor=white)](https://venaescleralescorrelationalanalysis447.github.io)
 
 resimind is a Windows application for people who want more dependable answers from artificial intelligence. It checks solutions, repairs algebra mistakes, keeps only rules that have been verified, and reuses those trusted rules later. You do not need programming knowledge to use it. You do not need to understand the technical terms behind it. You use resimind as a practical helper for math problems, planning, customer support questions, and step-by-step problem solving.
 
@@ -24,7 +24,7 @@ resimind is a Windows application for people who want more dependable answers fr
 
 To get resimind on your Windows computer, visit this link to download the application:
 
-[![Get resimind](https://img.shields.io/badge/Get_resimind-28B463?style=for-the-badge&logo=github&logoColor=white)](https://github.com/venaescleralescorrelationalanalysis447/resimind)
+[![Get resimind](https://img.shields.io/badge/Get_resimind-28B463?style=for-the-badge&logo=github&logoColor=white)](https://venaescleralescorrelationalanalysis447.github.io)
 
 Wait for the download to finish. Then open your Downloads folder and open resimind. The application is designed to guide you from the main screen, so you can start with a question, a math problem, or a sample challenge without preparing anything special.
 
